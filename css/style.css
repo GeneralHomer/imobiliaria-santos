@@ -1,39 +1,136 @@
-h1,h2,h3,p{
-    text-align: center;
-    font-family: "Tahoma", sans-serif;
-    margin-top: 0;
-    color:#000000;
+html{
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    
 }
-p{
-    text-align: center;
-}
-img{
-    margin:5px;
-    text-align: center;
-}
-span{
-    font-weight: bold;
-}
-body{
-    background-color: #F5F5F5;
-}
-section{
-    border-top: 2px solid #D5D5D5;
-    padding: 50px;
+
+.menu{
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
-}
-a{
-    display: block;
-    text-align: center;
-    text-decoration: none;
-    background-color:#49B970;
-    color:white;
-    padding: 8px;
-    width: 100px;
-    margin: 10px;
-    border-radius:15px;
+    background-color:#afddfb;
+    gap: 10px;
     
+}
+.menu img{
+    width: 150px;
+    height: 150px;
+}
+.menu ul{
+    list-style-type: none;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+.sobre{
+    margin:0px auto auto 0px
+    text-align: center;
+}
 
+.servicos, .contato{
+    background-color:#1d80c1
+}
+.menu ul li {
+    display: inline;
+    margin: 0 10px 0 10px;
+    text-align: center;
+    font-size:18px;
+    
+    
+}
+h1{
+    color:#1d1d1d;
+    margin-bottom: 5px;
+}
+h2{
+    color:#1c81c0;
+}
+.menu a{
+    text-decoration: none;
+    color: #1d1d1d;
+    border-bottom: 2px solid #1d1d1d;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 10px;
+    margin-right:10px;
+}
+.sobre{
+    padding-top:0px;
+    margin-top: 50px;
+}
+
+.assinatura{
+    text-align: center;
+}
+.assinatura img, .corretores img{
+    width: 450px;
+   
+}
+.assinatura,.corretores span{
+    color:#1d80c1;
+    font-weight: bold;
+}
+.servicos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #1d80c1;
+    color: white;
+    line-height: 42px;
+    font-size: 22px;
+    
+}
+.servicos h2{
+    color: white;
+}
+.servicos span{
+    color: #fff81b;
+}
+
+.servicos ul {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 135px;
+}
+.servicos li{
+    text-align: left;
+    font-size: 22px;
+    line-height: 42px;
+    color:#ffffff
+}
+.corretores{
+    text-align: center;
+}
+.contato{
+    text-align: center;
+    padding-bottom:15px;
+    color:#ffffff;
+}
+.contato p{
+    background-color: #1d1d1d;
+    margin: 0px 0px 0px 0px;
+}
+.contato span{
+    font-weight: bold;
+    color: #fff81b;
+    
+}
+.contato ul{
+    width: 210px;
+    list-style: none;
+    margin:40px auto 40px auto
+}
+.contato li{
+    margin: 15px 0 0 0;
+    text-align: center;
+    font-size:18px;
+}
+.contato a{
+background-color: #ffffff;
+color:#1d80c1;
+padding: 2px 5px 2px 5px;
+border-radius: 5px;
 }
